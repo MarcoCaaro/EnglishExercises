@@ -9,13 +9,13 @@ public class Exercise3 {
         // We create Scanner
         Scanner sc = new Scanner(System.in);
 
-        // Create length as double
+        // We create length as double
         double length;
-        // Create height as double
+        // We create height as double
         double height;
-        // Create area as double
+        // We create area as double
         double area;
-        // Create perimeter as double
+        // create perimeter as double
         double perimeter;
 
         // we display program title
